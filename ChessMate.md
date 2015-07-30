@@ -3,8 +3,7 @@ Web-based chess application hosting live games between human/computer opponents,
 **Installation:**  
 Running downloaded source code on localhost requires installation of third
 party assets using Composer. Instructions for installation of Composer can be
-found at: https://getcomposer.org/download/
-
+found at: https://getcomposer.org/download/  
 Source code can be compiled by navigating to cm1-master\ChessMate from a
 terminal/command prompt and running the following commands:
 composer update  
