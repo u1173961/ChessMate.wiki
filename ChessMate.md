@@ -1,6 +1,6 @@
 Web-based chess application hosting live games between human/computer opponents, written primarily in PHP/JavaScript & developed under the Symfony2 framework.
 
-**Installation:**
+**Installation:**  
 Running downloaded source code on localhost requires installation of third
 party assets using Composer. Instructions for installation of Composer can be
 found at: https://getcomposer.org/download/
