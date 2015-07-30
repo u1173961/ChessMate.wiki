@@ -7,15 +7,9 @@ found at: https://getcomposer.org/download/
 
 Source code can be compiled by navigating to cm1-master\ChessMate from a
 terminal/command prompt and running the following commands:
-
-composer update
-
-php app/console assets:install
-
-php app/console assetic:dump
-
-php app/console doctrine:database:create
-
-php app/console doctrine:schema:update --force
-
-php app/console doctrine:fixtures:load
+composer update  
+php app/console assets:install  
+php app/console assetic:dump  
+php app/console doctrine:database:create  
+php app/console doctrine:schema:update --force  
+php app/console doctrine:fixtures:load  
