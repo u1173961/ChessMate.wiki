@@ -7,11 +7,11 @@
 The following skills have been identified as relevant to successful project completion. Knowledge/skills that were yet to be acquired were marked T.L. (To Learn), skills that needed improvement were marked T.D. (To Develop). Remaining skills were pre-existing.
 
 Preliminary Skills:-<br>
-nbsp;nbsp;•  Research abilities<br>
-nbsp;nbsp;nbsp;nbsp;o Identify general requirements<br>
-nbsp;nbsp;nbsp;nbsp;o Locate appropriate resources<br>
-nbsp;nbsp;nbsp;nbsp;o Extract relevant/dismiss irrelevant information (T.D.)<br>
-nbsp;nbsp;•  Polling Abilities<br>
+&nbsp;&nbsp;•  Research abilities<br>
+&nbsp;vnbsp;&nbsp;&nbsp;o Identify general requirements<br>
+&nbsp;&nbsp;&nbsp;&nbsp;o Locate appropriate resources<br>
+&nbsp;&nbsp;&nbsp;&nbsp;o Extract relevant/dismiss irrelevant information (T.D.)<br>
+&nbsp;&nbsp;•  Polling Abilities<br>
        o Survey creation<br>
        o Survey despatch<br>
        o Interaction with target audience (T.D.)<br>
