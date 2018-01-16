@@ -1,8 +1,8 @@
-3	Methodology/Analysis
+# 3	Methodology/Analysis
 
-3.1	Planning
+## 3.1	Planning
 
-3.1.1	Identification of required skills
+### 3.1.1	Identification of required skills
 
 The following skills have been identified as relevant to successful project completion. Knowledge/skills that were yet to be acquired were marked T.L. (To Learn), skills that needed improvement were marked T.D. (To Develop). Remaining skills were pre-existing.
 
