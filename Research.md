@@ -20,10 +20,20 @@ In replacement, existing forum topics have been studied to gauge public opinion.
 
 In competitive areas, professional or sporting, the ability to track and compare performance is critical to skill development; it is difficult to move forward without knowing where one stands. Such knowledge is of particular use when deeming suitability of opponents, most so when expressed quantitatively.
 This applies greatly to the game of chess and, having many ardent advocates, a lot of time and effort has been invested in defining and improving methods for classification. Among the most significant, is the Elo system, developed by Hungarian-American physicist Arpad Elo (Ross, 2007). This system has been adapted many times since its inception in 1959 and is itself based around earlier principles/models. The Bradley-Terry probability model has most relevance offering a means to estimate outcomes from pair-wise comparisons:
- 
+
+<<IMAGE MISSING>> 
+
 This is implemented in Elo systems as the probability of player i beating player j being equal to player i’s current rating divided by the summed ratings of the players, where each rating is an exponential function of strength. Stanescu expresses this as: 
-with rating for player i:  
+
+<<IMAGE MISSING>> 
+
+with rating for player i: 
+
+<<IMAGE MISSING>> 
+ 
 This is rewritten, for statistical purposes, using the logistic function, as:
+
+<<IMAGE MISSING>>
  
 where Scale is the difference in player skill (2011, p. 12). 
 The Elo system is widely regarded as an acceptable means of assessing skill in various areas of competition. Pertinent to chess, however, Glickman questions the reliability of a player’s rating on initial assignment and after extended periods of inactivity. In proposed solution of this issue, standard deviation, dubbed Rating Deviation (RD) by Glickman, was introduced to the Elo system, as a measure of uncertainty. This addition forms the basis of the Glicko system (2011).
