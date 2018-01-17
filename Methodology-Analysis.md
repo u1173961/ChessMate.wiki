@@ -31,14 +31,11 @@ The following skills have been identified as relevant to successful project comp
 ### 3.2.5	Site navigation
 
 On navigation to the website, visitors will be confronted with a basic login screen allowing access as a guest or member.
-Entry Point
-***
 
+Entry Point
 ![entry point](http://elvenator.000webhostapp.com/storage/images/external/cm/image12.png)
 
 Main Screen 
-***
-
 Once logged in, as a guest or member, visitors will be directed to the Main screen where a game of chess can be commenced.
 
 
