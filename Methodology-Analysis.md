@@ -36,7 +36,16 @@ Entry Point
 
 ![entry point](http://elvenator.000webhostapp.com/storage/images/external/cm/image12.png)
 
-Main Screen 
+Main Screen
+
 Once logged in, as a guest or member, visitors will be directed to the Main screen where a game of chess can be commenced.
+
+![main screen](http://elvenator.000webhostapp.com/storage/images/external/cm/image13.png)
+
+## 3.3	Development
+
+### 3.3.1	Classes
+
+![class diagram](http://elvenator.000webhostapp.com/storage/images/external/cm/image14.png)
 
 
