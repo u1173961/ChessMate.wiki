@@ -1,3 +1,9 @@
-Appendix B: The Glicko System
+**Appendix B: The Glicko System**
 
-![glicko](http://elvenator.000webhostapp.com/storage/images/external/cm/image14.png)
+![glicko](http://elvenator.000webhostapp.com/storage/images/external/cm/image17.png)
+
+Appendix D: Test results
+JavaScript
+
+![js tests](http://elvenator.000webhostapp.com/storage/images/external/cm/image18.png)
+
