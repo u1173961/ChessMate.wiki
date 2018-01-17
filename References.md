@@ -1,4 +1,4 @@
-6	References
+# 6	References
 
 Fischer, Z. (2012). About: Best Places to Play Chess Online. Retrieved from http://zfchess.50webs.com/onlinechess.html
 
