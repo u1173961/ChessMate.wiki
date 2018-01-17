@@ -13,6 +13,9 @@ The following skills have been identified as relevant to successful project comp
 ![task breakdown](http://elvenator.000webhostapp.com/storage/images/external/cm/image6.png)
 
 ### 3.1.3	Ordered tasks
-
 ![ordered tasks](http://elvenator.000webhostapp.com/storage/images/external/cm/image7.png)
 
+## 3.2	Design Specification
+
+### 3.2.1	MoSCoW 
+![ordered tasks](http://elvenator.000webhostapp.com/storage/images/external/cm/image8.png)
