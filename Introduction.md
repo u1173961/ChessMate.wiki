@@ -32,6 +32,7 @@ For evaluation purposes, a virtual client can be envisaged as a ‘chess-philant
 
 ## 1.4	Achievements
 The project has succeeded in developing a working chess application hosting online games between human users. A sophisticated computer opponent has also been implemented.
-The problem area has been investigated with significant research into relevant areas: AI, animation, web protocols, etc. Research has had considerable influence on design choices.
+The problem area has been investigated with significant research into relevant areas: AI, animation, web protocols, etc.
+Research has had considerable influence on design choices.
 A powerful ratings system has been implemented, allowing players to track performance and compete at appropriate levels. 
-Understanding of common practises has been improved.
+Understanding of common practices has been improved.
