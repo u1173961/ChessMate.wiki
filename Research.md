@@ -26,15 +26,15 @@ This applies greatly to the game of chess and, having many ardent advocates, a l
  
 This is implemented in Elo systems as the probability of player i beating player j being equal to player i’s current rating divided by the summed ratings of the players, where each rating is an exponential function of strength. Stanescu expresses this as:
 
-![Stansecu pairwise comparison](http://elvenator.000webhostapp.com/storage/images/external/cm/image2.png)
+![image](https://github.com/u1173961/ChessMate/assets/11053673/b0b02bfd-bc11-4ae3-bac0-41dd0f2b70fa)
 
 with rating for player i: 
 
-![player i rating](http://elvenator.000webhostapp.com/storage/images/external/cm/image3.png)
+![image](https://github.com/u1173961/ChessMate/assets/11053673/8e4b489e-55ca-430c-8e34-c84b634df235)
 
 This is rewritten, for statistical purposes, using the logistic function, as:
 
-![logistic function expression](http://elvenator.000webhostapp.com/storage/images/external/cm/image4.png)
+![image](https://github.com/u1173961/ChessMate/assets/11053673/0b7df773-0aed-443f-9f7b-763dd7392a16)
  
 where Scale is the difference in player skill (2011, p. 12). 
 The Elo system is widely regarded as an acceptable means of assessing skill in various areas of competition. Pertinent to chess, however, Glickman questions the reliability of a player’s rating on initial assignment and after extended periods of inactivity. In proposed solution of this issue, standard deviation, dubbed Rating Deviation (RD) by Glickman, was introduced to the Elo system, as a measure of uncertainty. This addition forms the basis of the Glicko system (2011).
