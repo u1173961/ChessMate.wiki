@@ -6,6 +6,7 @@ party assets using Composer. Instructions for installation of Composer can be
 found at: https://getcomposer.org/download/  
 Source code can be compiled by navigating to the containing directory from a
 terminal/command prompt and running the following commands:  
+
 composer install
 
 php bin/console assets:install  
