@@ -5,7 +5,59 @@
 ### 3.1.1	Identification of required skills
 
 The following skills have been identified as relevant to successful project completion. Knowledge/skills that were yet to be acquired were marked T.L. (To Learn), skills that needed improvement were marked T.D. (To Develop). Remaining skills were preexisting.
-![required skills](http://elvenator.000webhostapp.com/storage/images/external/cm/image5.png)
+
+Preliminary Skills:-
+Research abilities
+oIdentify general requirements
+oLocate appropriate resources
+oExtract relevant/dismiss irrelevant information (T.D.)
+Polling Abilities
+oSurvey creation
+oSurvey despatch
+oInteraction with target audience (T.D.)
+Planning Methods
+oAssess/manage risk (T.D.)
+oAssign priority/timescales to tasks
+oAdhere to schedules or adapt when necessary
+
+Design Skills:-
+Conception
+oDerive use cases from requirements
+oStoryboarding
+ Screens/navigation
+oUML utilisation
+Use case diagrams
+Activity diagrams
+Sequence diagrams
+Class diagrams
+Graphic Design
+oBasic to modest familiarity with design software e.g. Adobe Photoshop (T.L.)
+
+Development Skills:-
+Knowledge of appropriate methodologies (T.D.)
+oAspects of Extreme Programming
+Iteration
+Programming Languages (T.D.)
+oPHP
+oJavaScript
+Animation using JQuery (T.L.)
+oAjax
+oMySQL
+oHTML
+oCSS
+Twitter Bootstrap
+Artificial Intelligence (T.L.)
+oExisting chess engines
+oGeneral theory
+
+Documentation Skills (T.D.):-
+Report Writing
+oCollation of research
+oPresentation
+oUse of language
+Evaluation
+oAnalytical approach
+oAssessment of accomplishment.
 
 ### 3.1.2	Task breakdown
 
