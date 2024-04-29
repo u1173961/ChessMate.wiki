@@ -9,7 +9,7 @@ The following skills have been identified as relevant to successful project comp
 
 ### 3.1.2	Task breakdown
 
-![task breakdown](http://elvenator.000webhostapp.com/storage/images/external/cm/image6.png)
+![image](https://github.com/u1173961/ChessMate/assets/11053673/ae4433c4-50dd-4d2f-94f7-8adc61401fbd)
 
 ### 3.1.3	Ordered tasks
 ![ordered tasks](http://elvenator.000webhostapp.com/storage/images/external/cm/image7.png)
