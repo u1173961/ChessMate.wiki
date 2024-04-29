@@ -64,21 +64,80 @@ oAssessment of accomplishment.
 ![image](https://github.com/u1173961/ChessMate/assets/11053673/ae4433c4-50dd-4d2f-94f7-8adc61401fbd)
 
 ### 3.1.3	Ordered tasks
-![ordered tasks](http://elvenator.000webhostapp.com/storage/images/external/cm/image7.png)
+![image](https://github.com/u1173961/ChessMate/assets/11053673/827512ac-6354-45b9-b460-37d3e488929b)
 
 ## 3.2	Design Specification
 
 ### 3.2.1	MoSCoW 
-![MoSCow](http://elvenator.000webhostapp.com/storage/images/external/cm/image8.png)
+
+M – MUST have this 
+MSuitable Graphical User Interface
+oSimple chess board 
+Basic graphics & animation
+Legal movement of pieces (according to standard chess)
+Drag & Drop
+Piece selection, square selection
+oCross-platform compatibility
+Browser independent (IE10+)
+Responsive layout
+Support for mobile devices
+oMembers area
+Accessible with valid login credentials
+MMechanism to search/match competitors with games
+MComputer opponent for when no match is found (open source at min.)
+MAbility to host chess games without error
+oAdherence to standard chess rules
+oNetwork
+Dropped connections handled
+oFair-play monitoring e.g. abandoning game, without conclusion 
+MUser Management
+oGuest/Member accounts with appropriate privileges
+Ability to change/reset details
+oRating calculation (Glicko-2) and tracking
+oDatabase storage (MySQL)
+
+
+
+
+S – Should have this (if at all possible) 
+SSophisticated GUI
+oIntermediate chess board 
+Improved graphics, smoother animation
+Identification of possible moves i.e. highlighted paths on board 
+Resizable board
+SCustomisable matches
+oGame length (default 10 min. per player)
+oRating level of opponent within range
+SText-based communication between opponents
+oPrevention of abusive language/offensive topics
+SOriginal characteristics to the computer opponent
+
+C – Could have this (if not affecting anything else) 
+CAbility to invite specific opponent e.g. by email
+CAbility to review games, move by move
+CCompletely original computer opponent
+CAnalysis of play: strengths, weaknesses etc.
+
+W – Won’t have this time (but would like in future) 
+WCommercial standard GUI
+oCustomisable interface
+Themes
+Layout
+oHigh standard chess board
+Professional graphics
+Choice of board & pieces
+WAbility to observe games being played by others
+WHighly advanced, original, computer opponent
+oAbility to learn from human opponent i.e. imitate a real player.
 
 ### 3.2.2	Use cases
-![use cases](http://elvenator.000webhostapp.com/storage/images/external/cm/image9.png)
+![image](https://github.com/u1173961/ChessMate/assets/11053673/663f1bab-6525-4d64-afc4-9b9f4161cc63)
 
 ### 3.2.3	Entity Relationships 
-![entity relationships](http://elvenator.000webhostapp.com/storage/images/external/cm/image10.png)
+![image](https://github.com/u1173961/ChessMate/assets/11053673/0997ef3d-170d-4913-a84a-de0bac12612a)
 
 ### 3.2.4	Program operation
-![program operation](http://elvenator.000webhostapp.com/storage/images/external/cm/image11.png)
+![image](https://github.com/u1173961/ChessMate/assets/11053673/b6e7b199-17da-4385-8205-04d58d2140f8)
 
 ### 3.2.5	Site navigation
 
@@ -86,23 +145,24 @@ On navigation to the website, visitors will be confronted with a basic login scr
 
 Entry Point
 
-![entry point](http://elvenator.000webhostapp.com/storage/images/external/cm/image12.png)
+![image](https://github.com/u1173961/ChessMate/assets/11053673/d0a565f7-95e2-4c51-97ab-db8143099f11)
 
 Main Screen
 
 Once logged in, as a guest or member, visitors will be directed to the Main screen where a game of chess can be commenced.
 
-![main screen](http://elvenator.000webhostapp.com/storage/images/external/cm/image13.png)
+![image](https://github.com/u1173961/ChessMate/assets/11053673/2bf8d354-d9f8-401e-b04c-657e09406698)
 
 ## 3.3	Development
 
 ### 3.3.1	Classes
 
-![class diagram1](http://elvenator.000webhostapp.com/storage/images/external/cm/image14.png)
-
-![class diagram2](http://elvenator.000webhostapp.com/storage/images/external/cm/image15.png)
-
-![class diagram3](http://elvenator.000webhostapp.com/storage/images/external/cm/image16.png)
+![image](https://github.com/u1173961/ChessMate/assets/11053673/22c26965-525a-46d0-9e56-e0edaa67315f)
+![image](https://github.com/u1173961/ChessMate/assets/11053673/c28af179-7986-45dd-9d6c-318962dfb637)
+![image](https://github.com/u1173961/ChessMate/assets/11053673/cfb9c19d-8bfe-4006-bf65-d0cfcd95025e)
+![image](https://github.com/u1173961/ChessMate/assets/11053673/3e409664-b6f4-45e8-9030-f1b409322a74)
+![image](https://github.com/u1173961/ChessMate/assets/11053673/42011d07-d693-4eaf-9825-e5303660fad1)
+![image](https://github.com/u1173961/ChessMate/assets/11053673/ad84553d-89c3-4d9b-971f-aacc1f98d79d)
 
 ### 3.3.2	Implementation
 
